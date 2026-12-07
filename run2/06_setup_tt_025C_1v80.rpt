@@ -1,0 +1,30 @@
+Startpoint: resetn (input port clocked by clk)
+Endpoint: mem_la_read (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   5.00    5.00 ^ input external delay
+   0.06    5.06 ^ resetn (in)
+   0.23    5.30 ^ load_slew247/X (sky130_fd_sc_hd__clkbuf_8)
+   0.26    5.55 ^ load_slew246/X (sky130_fd_sc_hd__clkbuf_8)
+   0.38    5.93 ^ _04965_/X (sky130_fd_sc_hd__and3_2)
+   0.01    5.94 ^ mem_la_read (out)
+           5.94   data arrival time
+
+  25.00   25.00   clock clk (rise edge)
+   0.00   25.00   clock network delay (propagated)
+  -0.25   24.75   clock uncertainty
+   0.00   24.75   clock reconvergence pessimism
+  -5.00   19.75   output external delay
+          19.75   data required time
+---------------------------------------------------------
+          19.75   data required time
+          -5.94   data arrival time
+---------------------------------------------------------
+          13.81   slack (MET)
+
+

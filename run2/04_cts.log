@@ -1,0 +1,117 @@
+OpenROAD dcf36133a369abc8f3c5e5738cd4d82e4903c0e0 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__clkbuf_4
+                    sky130_fd_sc_hd__clkbuf_8
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0007] Net "clk" found for clock "clk".
+[INFO CTS-0010]  Clock net "clk" has 1597 sinks.
+[INFO CTS-0008] TritonCTS found 1 clock nets.
+[INFO CTS-0097] Characterization used 2 buffer(s) types.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk.
+[INFO CTS-0028]  Total number of sinks: 1597.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0023]  Original sink region: [(14065, 25900), (444625, 441940)].
+[INFO CTS-0024]  Normalized sink region: [(1.03419, 1.90441), (32.693, 32.4956)].
+[INFO CTS-0025]     Width:  31.6588.
+[INFO CTS-0026]     Height: 30.5912.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 799
+    Sub-region size: 15.8294 X 30.5912
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 400
+    Sub-region size: 15.8294 X 15.2956
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 200
+    Sub-region size: 7.9147 X 15.2956
+[INFO CTS-0034]     Segment length (rounded): 4.
+ Level 4
+    Direction: Vertical
+    Sinks per sub-region: 100
+    Sub-region size: 7.9147 X 7.6478
+[INFO CTS-0034]     Segment length (rounded): 4.
+ Level 5
+    Direction: Horizontal
+    Sinks per sub-region: 50
+    Sub-region size: 3.9574 X 7.6478
+[INFO CTS-0034]     Segment length (rounded): 2.
+ Level 6
+    Direction: Vertical
+    Sinks per sub-region: 25
+    Sub-region size: 3.9574 X 3.8239
+[INFO CTS-0034]     Segment length (rounded): 2.
+ Level 7
+    Direction: Horizontal
+    Sinks per sub-region: 13
+    Sub-region size: 1.9787 X 3.8239
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 1597.
+[INFO CTS-0018]     Created 145 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 3.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
+[INFO CTS-0015]     Created 145 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 5:2, 6:5, 7:5, 8:9, 9:12, 10:7, 11:10, 12:11, 13:6, 14:15, 15:17, 16:16, 17:7, 18:3, 19:2, 20:1..
+[INFO CTS-0017]     Max level of the clock tree: 7.
+[INFO CTS-0098] Clock net "clk"
+[INFO CTS-0099]  Sinks 1705
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 556.66 um
+[INFO CTS-0102]  Path depth 3 - 3
+[INFO CTS-0207]  Dummy loads inserted 108
+[INFO RSZ-0058] Using max wire length 4535um.
+Placement Analysis
+---------------------------------
+total displacement       2368.1 u
+average displacement        0.2 u
+max displacement            9.6 u
+original HPWL          263915.9 u
+legalized HPWL         265671.7 u
+delta HPWL                    1 %
+
+=== BEFORE TIMING REPAIR ===
+Clock clk
+   1.14 source latency _11398_/CLK ^
+  -1.10 target latency _09971_/CLK ^
+   0.25 clock uncertainty
+   0.00 CRPR
+--------------
+   0.28 setup skew
+
+worst slack max 8.83
+worst slack min 0.59
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0098] No setup violations found
+[INFO RSZ-0033] No hold violations found.
+Placement Analysis
+---------------------------------
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL          265671.7 u
+legalized HPWL         265671.7 u
+delta HPWL                    0 %
+
+=== AFTER TIMING REPAIR ===
+Clock clk
+   1.14 source latency _11398_/CLK ^
+  -1.10 target latency _09971_/CLK ^
+   0.25 clock uncertainty
+   0.00 CRPR
+--------------
+   0.28 setup skew
+
+worst slack max 8.83
+worst slack min 0.59
+Design area 98543 um^2 50% utilization.

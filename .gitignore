@@ -1,0 +1,6 @@
+runs/
+*.odb
+*.spef
+*.def
+*.guide
+08_state.json

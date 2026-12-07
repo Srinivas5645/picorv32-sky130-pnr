@@ -1,0 +1,22 @@
+OpenROAD dcf36133a369abc8f3c5e5738cd4d82e4903c0e0 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO RSZ-0046] Found 1088 endpoints with hold violations.
+Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   | Endpoint
+--------------------------------------------------------------------------------------
+        0 |       0 |       0 |            0 |    +0.0% |   0.019 |   0.000 | _10063_/D
+    final |       0 |    1082 |            0 |   +11.0% |   0.051 |   0.000 | _11371_/D
+--------------------------------------------------------------------------------------
+[INFO RSZ-0032] Inserted 1082 hold buffers.
+Placement Analysis
+---------------------------------
+total displacement       5330.3 u
+average displacement        0.5 u
+max displacement           15.7 u
+original HPWL          271031.7 u
+legalized HPWL         275369.3 u
+delta HPWL                    2 %
+
+worst slack min 0.05
+Design area 109374 um^2 56% utilization.
