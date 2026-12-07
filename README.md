@@ -27,6 +27,8 @@ Physical implementation of the [PicoRV32](https://github.com/YosysHQ/picorv32) R
 | Typical (tt, 25C, 1.80V) | +13.81 ns | +0.24 ns | 0 |
 | Fast (ff, -40C, 1.95V) | +14.12 ns | +0.05 ns | 0 |
 
+Slew and capacitance are checked against the cell library limits (1.50 ns for slew).
+
 ## Problems found and fixed
 
 ### 1. Slew and capacitance violations at signoff
@@ -50,6 +52,16 @@ The first version met setup and hold in every corner, but still had thousands of
 Routing was DRC-clean, but 15 antenna violations were left. The diodes had been placed using planned routes, and filler cells had already taken the free space.
 
 **Fix:** route first, repair antennas on the real wires, reroute, and add fillers last. Violations went from 15 to 3 to 0.
+
+## Layout stages
+
+**Power grid and pins:** met1 rails (red), met4 straps (pink), met5 straps (blue), with the memory pins on the right and the coprocessor pins on the left.
+
+![Power grid and pins](images/power_grid.png)
+
+**Standard cell placement** (first version, before the slew fix)
+
+![Standard cell placement](images/placement.png)
 
 ## Flow
 
