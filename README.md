@@ -117,6 +117,5 @@ done
 
 - CPU design: [PicoRV32](https://github.com/YosysHQ/picorv32) by Claire Xenia Wolf, ISC licence
 - Tools: OpenROAD, LibreLane, Yosys, Magic, KLayout, Netgen
-- The Tcl scripts and this README were developed with help from an AI assistant (Claude)
 
 **Author:** Srinivas Narasimhan Kaushik
